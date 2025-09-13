@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-13T16:05:26 BST" name="Default suite" finished-at="2025-09-13T16:05:54 BST" duration-ms="28032">
+    <groups>
+      <group name="requiresLogin">
+        <method signature="SendParcelTest.createSendParcelRequest()[pri:0, instance:com.evri.tests.SendParcelTest@7c7a06ec]" name="createSendParcelRequest" class="com.evri.tests.SendParcelTest"/>
+      </group> <!-- requiresLogin -->
+    </groups>
+    <test started-at="2025-09-13T16:05:26 BST" name="Default test" finished-at="2025-09-13T16:05:54 BST" duration-ms="28032">
+      <class name="com.evri.tests.SendParcelTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.evri.tests.SendParcelTest@7c7a06ec]" started-at="2025-09-13T16:05:26 BST" name="setUp" finished-at="2025-09-13T16:05:43 BST" duration-ms="17250" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.evri.tests.SendParcelTest.createSendParcelRequest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.evri.tests.SendParcelTest@7c7a06ec]" started-at="2025-09-13T16:05:43 BST" name="setUp" finished-at="2025-09-13T16:05:43 BST" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="createSendParcelRequest()[pri:0, instance:com.evri.tests.SendParcelTest@7c7a06ec]" started-at="2025-09-13T16:05:43 BST" name="createSendParcelRequest" description="Create send parcel request and verify all summary details" finished-at="2025-09-13T16:05:54 BST" duration-ms="10513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createSendParcelRequest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.evri.tests.SendParcelTest@7c7a06ec]" started-at="2025-09-13T16:05:54 BST" name="tearDown" finished-at="2025-09-13T16:05:54 BST" duration-ms="199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.evri.tests.SendParcelTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

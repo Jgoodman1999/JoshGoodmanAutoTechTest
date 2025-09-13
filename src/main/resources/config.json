@@ -1,0 +1,72 @@
+{
+  "application": {
+    "baseUrl": "https://www.evri.com",
+    "name": "Evri Website"
+  },
+  "credentials": {
+    "validUser": {
+      "email": "evriTest123@gmail.com",
+      "password": "testEvri123!"
+    },
+    "invalidUser": {
+      "email": "invalid@email.com",
+      "password": "invalidpassword"
+    }
+  },
+  "testData": {
+    "parcelBooking": {
+      "fromPostcode": "BD11 1NE",
+      "toPostcode": "BD11 1ND",
+      "weight": "Under 1kg",
+      "parcelSize": "Postable",
+      "deliverySpeed": "Standard",
+      "dropOffMethod": "ParcelShop or Locker Drop off",
+      "expectedTotalPrice": "£2.70"
+    }
+  },
+  "expectedSummaryValues": {
+    "sendingRestrictions": "You can send parcels up to 120cm long and with a combined length and circumference of 245cm.",
+    "nearestDropOffLocation": "Patels Off Licence, 1 Ashwood Parade, Gildersome, Morley, LEEDS, LS27 7AR, GB",
+    "parcelDetails": {
+      "weight": "Under 1kg",
+      "size": "Postable",
+      "deliverySpeed": "Standard delivery",
+      "dropOffMethod": "Drop off",
+      "deliveryLocation": "Home or business"
+    },
+    "boldDimensions": ["120cm", "245cm"]
+  },
+  "errorMessages": {
+    "emailBlank": "Email can't be blank",
+    "passwordBlank": "Password can't be blank"
+  },
+  "browser": {
+    "defaultBrowser": "chrome",
+    "headless": false,
+    "windowSize": {
+      "width": 1920,
+      "height": 1080
+    },
+    "timeouts": {
+      "implicitWait": 10,
+      "explicitWait": 15,
+      "pageLoadTimeout": 30
+    }
+  },
+  "reporting": {
+    "takeScreenshotsOnFailure": true,
+    "screenshotPath": "test-output/screenshots",
+    "reportPath": "test-output/reports"
+  },
+  "environments": {
+    "dev": {
+      "baseUrl": "https://dev.evri.com"
+    },
+    "staging": {
+      "baseUrl": "https://staging.evri.com"
+    },
+    "prod": {
+      "baseUrl": "https://www.evri.com"
+    }
+  }
+}

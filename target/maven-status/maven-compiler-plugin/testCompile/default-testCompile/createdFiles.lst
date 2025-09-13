@@ -1,0 +1,5 @@
+com\evri\tests\LoginPageTest.class
+com\evri\hooks\Hooks.class
+com\evri\pages\HomePage.class
+com\evri\tests\HomePageTest.class
+com\evri\pages\LoginPage.class
