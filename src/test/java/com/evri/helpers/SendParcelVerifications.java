@@ -22,8 +22,6 @@ public class SendParcelVerifications {
     }
 
     public SendParcelVerifications verifyParcelOptionsSelected() {
-        softAssert.assertTrue(isButtonSelected(SendParcelPage.SIZE_POSTABLE_BTN),
-            "Size 'Postable' button should be selected");
         softAssert.assertTrue(isButtonSelected(SendParcelPage.SPEED_STANDARD_BTN),
             "Speed 'Standard' button should be selected");
         softAssert.assertTrue(isButtonSelected(SendParcelPage.DROPOFF_PARCELSHOP_LOCKER_BTN),

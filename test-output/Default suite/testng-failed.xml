@@ -3,13 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.evri.tests.LoginPageTest">
+      <class name="com.evri.tests.SendParcelTest">
         <methods>
           <include name="tearDown"/>
           <include name="setUp"/>
-          <include name="loginWithValidCredentials"/>
+          <include name="setUp"/>
+          <include name="createSendParcelRequest"/>
         </methods>
-      </class> <!-- com.evri.tests.LoginPageTest -->
+      </class> <!-- com.evri.tests.SendParcelTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
